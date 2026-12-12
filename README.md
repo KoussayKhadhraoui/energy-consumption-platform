@@ -1,3 +1,6 @@
+Project Contributors
+- Koussay Khadhraoui
+- Ezer Hadjamor
 ## 📊 Dataset
 
 This project uses the **Individual Household Electric Power Consumption** dataset from the UCI Machine Learning Repository.
